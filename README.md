@@ -29,12 +29,6 @@ Hi my name is Thomas Melody, I'm a Cyber Security student studying at Leeds Beck
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThomasMelody007&theme=radical)
 
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThomasMelody007&theme=radical)
-
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ThomasMelody007&theme=radical)
-
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ThomasMelody007&theme=radical&utcOffset=0)
-
 
 ## 📊 Profile Summary
 
