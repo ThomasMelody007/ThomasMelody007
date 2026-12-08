@@ -20,6 +20,11 @@ Hi my name is Thomas Melody, I'm a Cyber Security student studying at Leeds Beck
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=ThomasMelody007&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
+## 📊 Profile Summary
+
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThomasMelody007&theme=radical)
+
+
 ---
 ![Profile Views](https://komarev.com/ghpvc/?username=ThomasMelody007&color=fe428e&style=for-the-badge&label=PROFILE+VIEWS)
 
