@@ -27,6 +27,8 @@ Hi my name is Thomas Melody, I'm a Cyber Security student studying at Leeds Beck
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=ThomasMelody007&theme=radical&hide_border=false&v=2)
 
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=ThomasMelody007&theme=radical&hide_border=false&layout=compact)
+
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ThomasMelody007&theme=radical)
 
 
